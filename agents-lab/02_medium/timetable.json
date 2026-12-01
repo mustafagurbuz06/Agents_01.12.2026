@@ -1,0 +1,20 @@
+{
+  "Monday": [
+    {"time": "09:00-11:00", "course": "Calculus I"},
+    {"time": "13:00-15:00", "course": "Programming I"}
+  ],
+  "Tuesday": [
+    {"time": "10:00-12:00", "course": "Linear Algebra"},
+    {"time": "14:00-16:00", "course": "Physics I"}
+  ],
+  "Wednesday": [
+    {"time": "09:00-11:00", "course": "Academic English"}
+  ],
+  "Thursday": [
+    {"time": "11:00-13:00", "course": "Data Engineering"},
+    {"time": "15:00-17:00", "course": "Calculus I"}
+  ],
+  "Friday": [
+    {"time": "09:00-12:00", "course": "Physics Lab"}
+  ]
+}
